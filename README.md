@@ -27,7 +27,10 @@ Road Traffic Management Corporation (RTMC), *State of Road Safety Report, 2023-2
 - Deaths: Table 2, page 21
 - Registered vehicles, December 2023: Table 4, page 31
 
-The PDF is not included in this repository.
+Read the report on the RTMC website:
+[2023-2024 Festive State of Road Safety Report](https://servicedesk.rtmc.co.za/images/rtmc/docs/traffic_reports/festive/2023---2024-Festive-State-of-Road-Safety-Report-.pdf)
+
+To run the scripts, download it and save it as `data/report.pdf`.
 
 ## How it works
 
